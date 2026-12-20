@@ -3,7 +3,7 @@ module github.com/suhlig/fipe
 go 1.27.2
 
 require (
-	al.essio.dev/pkg/shellescape v1.6.0
+	al.essio.dev/pkg/shellescape v1.6.1
 	github.com/concourse/concourse v1.6.1-0.20260526150512-ac60be5f0435
 )
 
